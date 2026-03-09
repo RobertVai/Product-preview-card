@@ -1,0 +1,58 @@
+.pageWrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(30, 38%, 92%);
+}
+
+.card {
+  max-width: 600px;
+  display: flex;
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.imageBlock {
+  width: 50%;
+}
+
+.textBlock {
+  background-color: white;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 1rem;
+}
+
+.perfumeInfo {
+  color: gray;
+}
+
+.price {
+  color: hsl(158, 36%, 37%);
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.oldPrice {
+  text-decoration: line-through;
+  font-size: 1rem;
+  color: grey;
+}
+
+.addButton {
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: none;
+}
